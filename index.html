@@ -332,6 +332,15 @@ body[data-home="E"]:not(.sub) .cover-e{padding-top:44px}
 .say{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:700;color:var(--ink);text-align:center;margin-bottom:10px;font-size:17px}
 .copied{font-size:14px;color:var(--wine);text-align:center;margin-top:6px;min-height:20px}
 
+/* 방송·언론 */
+.media{margin:20px 0 4px;padding:22px 10px 20px;text-align:center;background:#1F3A5F;border-radius:18px;color:#fff}
+.media .eb{font-size:11px;letter-spacing:.2em;color:#AFC3DC;margin-bottom:6px}
+.media h3{font-family:"Noto Serif KR",serif;font-size:clamp(17px,4.8vw,22px);font-weight:700;color:#fff;margin:0 0 16px;word-break:keep-all}
+.media .mlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center}
+.media .mit{padding:4px;word-break:keep-all}
+.media .mit+.mit{border-left:1px solid rgba(255,255,255,.25)}
+.media .mit b{display:block;font-family:"Noto Serif KR",serif;font-size:clamp(13px,3.7vw,18px);font-weight:700;color:#fff;line-height:1.3;white-space:nowrap}
+.media .mit span{display:block;font-size:clamp(11px,3vw,13px);color:#AFC3DC;margin-top:3px;white-space:nowrap}
 /* 가맹문의 */
 .fr-list{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .fr-list > div{display:flex;gap:14px;align-items:flex-start;padding:14px 16px}
@@ -483,6 +492,15 @@ body.sub footer{display:none}
     <a href="#teachers"><div class="t"><b>강사소개</b><span>강사별 경력 · 이력</span></div><i>→</i></a>
     <a href="#map"><div class="t"><b>오시는 길</b><span>창원점 · 대구점 · 양산점</span></div><i>→</i></a>
   </div>
+  <section class="media" aria-label="방송·언론 소개">
+    <div class="eb">ON AIR · PRESS</div>
+    <h3>방송과 언론이 주목한 아르떼스피치</h3>
+    <div class="mlist">
+      <div class="mit"><b>금쪽같은 내새끼</b><span>솔루션 진행</span></div>
+      <div class="mit"><b>신영일의</b><span>비즈정보플러스</span></div>
+      <div class="mit"><b>신문 보도</b><span>다수</span></div>
+    </div>
+  </section>
 </div>
 
 <div class="view" id="v-greet" data-title="인사말" data-parent="about">
